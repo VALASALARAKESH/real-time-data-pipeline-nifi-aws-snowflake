@@ -1,0 +1,4 @@
+customer_id,first_name,last_name,email,street,city,state,country,source_version
+1,Danielle,Johnson,customer1@example.invalid,32181 Johnson Course Apt. 389,New Jamesside,Nebraska,US,1
+2,Jeffrey,Lawrence,customer2@example.invalid,65423 Garcia Light,West Melanieview,Arizona,US,1
+3,Jessica,Herrera,customer3@example.invalid,84959 Janet Cape Apt. 413,South Joshuastad,Hawaii,US,1
